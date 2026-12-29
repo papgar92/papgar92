@@ -21,8 +21,9 @@
 
 - Administro la infraestructura IT y el tenant Microsoft 365 de una organización de tres sedes del sector Defensa.
 - He puesto en marcha la **monitorización** (Uptime Kuma, LibreNMS por SNMPv3) y un **SIEM con Wazuh** sobre servidores Linux cifrados y bastionados, con alertas centralizadas por Microsoft Graph.
-- **Bastionado de identidad:** limpieza de grupos privilegiados en Active Directory, Windows LAPS y BitLocker con la clave custodiada en Entra ID.
-- **Copias que se prueban:** copia cifrada del ERP en un NAS aislado y restauraciones verificadas de forma periódica.
+- **Bastionado de identidad:** Active Directory y controladores de dominio con mínimo privilegio y cuenta de emergencia, Windows LAPS y BitLocker con la clave custodiada en Entra ID.
+- **PKI interna** de dos niveles, con la raíz desconectada, para los certificados de los servicios internos.
+- **Copias que se prueban:** copias del ERP cifradas, verificadas y fuera de sede, con restauraciones de prueba periódicas.
 - Documentación como código (Git, ADR, runbooks) y cambios en producción siempre con simulación previa y rollback.
 - Antes: casi 9 años de soporte técnico 24×7 y soporte IT N1-N2 en entornos Microsoft.
 
